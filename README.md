@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/devkudzie-image-sage-mcp-badge.png)](https://mseep.ai/app/devkudzie-image-sage-mcp)
+
 # Image Sage MCP — give your agent eyes for images
 
 An MCP (Model Context Protocol) server that provides a single tool, `Image Sage`, for analyzing images from URLs or local file paths and returning structured results.
